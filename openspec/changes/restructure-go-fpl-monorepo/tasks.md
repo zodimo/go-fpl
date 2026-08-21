@@ -43,4 +43,4 @@
 
 - [x] 7.1 Commit the restructuring to `go-fpl`
 - [x] 7.2 Create initial `v0.1.0` tags: `fpl/v0.1.0`, `either/v0.1.0`, `maybe/v0.1.0` (pushed to origin)
-- [ ] 7.3 Apply deprecation READMEs as separate commits to `zodimo/go-either` and `zodimo/go-maybe` (drafts in `/tmp/opencode/deprecation/`; deferred — external repos)
+- [ ] 7.3 Apply deprecation READMEs as separate commits to `zodimo/go-either` and `zodimo/go-maybe` (drafts in `/tmp/opencode/deprecation/`; **deferred** — external repos)
