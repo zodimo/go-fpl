@@ -24,9 +24,9 @@
 ## 4. Workspace and build verification
 
 - [x] 4.1 Rewrite `go.work` to `use` `./fpl`, `./either`, `./maybe`, `./examples`
-- [ ] 4.2 Regenerate `go.work.sum` (blocked until `maybe/v0.1.0` tag is published; `go work sync` needs it)
+- [x] 4.2 Regenerate `go.work.sum` (empty: all four modules are local workspace modules; `go work sync` succeeds)
 - [x] 4.3 Verify `go build ./...` succeeds from the repository root (verified per-module in workspace; module-less root has no `./...`)
-- [ ] 4.4 Verify each module builds standalone from outside the workspace (release-order smoke test) (fpl/maybe pass; either/examples need published tags)
+- [x] 4.4 Verify each module builds standalone from outside the workspace (release-order smoke test) (all four pass after tagging `maybe/either/fpl` v0.1.0)
 
 ## 5. Release tooling
 
@@ -41,6 +41,6 @@
 
 ## 7. Commit and initial releases
 
-- [ ] 7.1 Commit the restructuring to `go-fpl`
-- [ ] 7.2 Create initial `v0.1.0` tags: `fpl/v0.1.0`, `either/v0.1.0`, `maybe/v0.1.0`
-- [ ] 7.3 Apply deprecation READMEs as separate commits to `zodimo/go-either` and `zodimo/go-maybe`
+- [x] 7.1 Commit the restructuring to `go-fpl`
+- [x] 7.2 Create initial `v0.1.0` tags: `fpl/v0.1.0`, `either/v0.1.0`, `maybe/v0.1.0` (pushed to origin)
+- [ ] 7.3 Apply deprecation READMEs as separate commits to `zodimo/go-either` and `zodimo/go-maybe` (drafts in `/tmp/opencode/deprecation/`; deferred — external repos)
